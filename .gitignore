@@ -1,0 +1,6 @@
+.pio/
+src/pagina.h
+prove/*.so
+prove/*.png
+prove/prova_pc
+__pycache__/

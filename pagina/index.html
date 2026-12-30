@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comando testa Zifon</title>
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -12 108 106'%3E%3Cpath fill='%2300A19A' d='M0 0L50 81.5L89 17H74L49.5 56.5L15 0Z'/%3E%3Cpath fill='%2393BBB8' d='M20.5 0L28 13H56L42.5 36L49.5 48L72 13H91.5L100 0Z'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:VT;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}
+:root{color-scheme:dark;--bg:#0a0a0b;--pan:#17191a;--riga:#303435;--ink:#ececea;--soft:#adb3b1;--acc:#00a19a;--carta:#93bbb8;--avv:#e2583e}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,Roboto,"Segoe UI",sans-serif;display:flex;flex-direction:column;overflow:hidden;font-variant-numeric:tabular-nums}
+button,input,select{font:inherit;color:inherit;min-height:44px;border-radius:6px;border:1px solid var(--riga);background:var(--pan)}
+button{padding:0 14px;cursor:pointer;touch-action:manipulation}button:active{background:#303435}button:disabled{opacity:.45;cursor:default}
+input,select{width:100%;padding:0 10px}
+:focus-visible{outline:3px solid var(--carta);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+header{display:flex;align-items:center;gap:10px;padding:10px 16px}
+#vt{width:42px;flex:none}h1{margin:0;line-height:1.1}h1 b{display:block;font:700 23px/1 VT,'Arial Narrow',Arial,sans-serif}h1 span{display:block;margin-top:3px;font-size:14px;font-weight:400;color:var(--soft)}
+#sim{margin-left:auto;min-height:44px;font-size:14px;color:var(--soft)}#sim.si{color:var(--carta)}#sim.no{color:#fff;background:#7d2a1b;border-color:var(--avv)}.tg[aria-pressed=true]{background:var(--carta);color:#04110f;font-weight:650}.due .tg{padding:6px 10px}h2{font-size:16px;margin:6px 0 0}p{margin:0}input[type=file]{padding:9px}
+main{flex:1;min-height:0;display:grid;grid-template-rows:minmax(200px,44%) minmax(0,1fr)}
+#mappa{display:flex;flex-direction:column;min-height:0;background:#050606}
+#mappa svg{width:100%;flex:1;min-height:0;display:block;order:1;touch-action:manipulation}
+.uomo{fill:#1f2a2a}.vuoto{fill:var(--avv);fill-opacity:.2}.oriz{stroke:#5d7472;stroke-width:1;vector-effect:non-scaling-stroke;stroke-dasharray:5 5}
+#modi{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--riga);border-block:1px solid var(--riga)}#modi button{border:0;border-radius:0;padding:0 4px}#modi [aria-pressed=true]{background:var(--carta);color:#04110f;font-weight:650}
+.c{fill:#ececea;fill-opacity:.03;stroke:#5d7472;stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}
+.c.ok{fill:var(--carta);fill-opacity:.62;stroke:#0a0a0b}.c.no{fill:var(--avv);fill-opacity:.8;stroke:#0a0a0b}
+.c{outline:none!important}
+#quadro rect{fill:none;stroke:#fff;stroke-width:2.5;vector-effect:non-scaling-stroke;pointer-events:none}
+#quadro.lampo rect{fill:#fff;fill-opacity:.9}
+#pos,#nota{padding:5px 16px;font-size:14px;color:var(--soft)}
+#nota{order:2;min-height:30px;color:var(--ink)}
+#pannello{display:flex;flex-direction:column;min-height:0}
+[role=tablist]{display:flex;border-bottom:1px solid var(--riga);background:var(--pan)}
+[role=tab]{flex:1;border:0;border-radius:0;background:none;color:var(--soft);padding:0 4px}
+[role=tab][aria-selected=true]{color:var(--ink);box-shadow:inset 0 -3px var(--acc);font-weight:600}
+[role=tabpanel]{flex:1;overflow:auto;padding:14px 16px;display:grid;gap:14px;align-content:start;grid-auto-rows:max-content}[hidden]{display:none!important}
+.muovi{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:center}
+#joy{width:150px;height:150px;border-radius:50%;background:#050606;border:1px solid var(--riga);position:relative;touch-action:none;cursor:grab}
+#joy::before,#joy::after{content:"";position:absolute;background:var(--riga);left:50%;top:14px;bottom:14px;width:1px}#joy::after{top:50%;left:14px;right:14px;bottom:auto;width:auto;height:1px}
+#leva{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px;border-radius:50%;background:var(--carta);z-index:1}
+.col{display:grid;gap:8px}.due{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tre{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+label,.et{display:grid;gap:4px;font-size:14px;color:var(--soft)}label>*{color:var(--ink);font-size:16px}
+label b{font-weight:600;font-size:14px;float:right}input[type=range]{padding:0;border:0;background:none;accent-color:var(--acc)}
+.fr{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.fr button{padding:0;font-size:20px}
+.dati{margin:0;padding:10px 12px;background:var(--pan);border-radius:6px;font-size:15px}
+#preset{display:flex;gap:8px;overflow-x:auto;min-height:46px}#preset button{flex:none}
+footer{display:flex;align-items:center;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--pan);border-top:1px solid var(--riga);position:relative}
+#barra{position:absolute;left:0;top:-3px;height:4px;width:0;background:var(--acc)}
+#conto{flex:1;line-height:1.2}#conto strong{font-size:22px;display:block}#conto span{font-size:14px;color:var(--soft)}
+#vai{background:var(--acc);border-color:var(--acc);color:#04110f;font-weight:700;min-height:52px;padding:0 22px}#stop{min-height:52px;border-color:var(--carta)}
+@media(min-width:820px){main{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,1fr) 400px}}
+</style></head><body>
+<header><svg id="vt" viewBox="0 0 100 82" aria-hidden="true"><path fill="#00A19A" d="M0 0L50 81.5L89 17H74L49.5 56.5L15 0Z"/><path fill="#93BBB8" d="M20.5 0L28 13H56L42.5 36L49.5 48L72 13H91.5L100 0Z"/></svg><h1><b>VUILLERMOZFOTO</b><span>Comando testa Zifon</span></h1><button id="sim">Collego…</button></header>
+<div id="modi" role="group" aria-label="Tipo di foto"><button data-m="area">Ritratto e area</button><button data-m="pano">Panoramica</button><button data-m="sfera">Sferica</button></div>
+<main>
+<div id="mappa"><svg id="svg" preserveAspectRatio="xMidYMid meet" aria-label="Mappa degli scatti"><g id="fig"></g><g id="celle"></g><g id="quadro"><rect/><rect/></g></svg><div id="pos"></div><div id="nota" role="status"></div></div>
+<div id="pannello">
+<div role="tablist"><button role="tab" id="t0" aria-controls="p0">Area</button><button role="tab" id="t1" aria-controls="p1">Obiettivo</button><button role="tab" id="t2" aria-controls="p2">Tempi</button><button role="tab" id="t3" aria-controls="p3">Testa</button></div>
+<section role="tabpanel" id="p0" aria-labelledby="t0">
+ <div class="muovi"><div id="joy" tabindex="0" role="application" aria-label="Joystick: trascina o usa le frecce"><div id="leva"></div></div>
+ <div class="col"><label><span>Velocità <b id="ovel"></b></span><input type="range" id="vel" min="1" max="8" step="1"></label>
+ <div class="et">Passo di 0,5°<div class="fr"><button data-p="-1,0" aria-label="Sinistra">←</button><button data-p="0,1" aria-label="Su">↑</button><button data-p="0,-1" aria-label="Giù">↓</button><button data-p="1,0" aria-label="Destra">→</button></div></div></div></div>
+ <div class="due" data-solo="area"><button id="segA">Segna A ↖</button><button id="segB">Segna B ↘</button></div>
+ <div class="due" data-solo="pano"><label>Ampiezza (gradi)<input id="amp" type="number" inputmode="numeric" min="20" max="360" step="5"></label><label>File in altezza<select id="fil"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></div>
+ <p class="dati" data-solo="sfera" id="sf"></p>
+ <button id="qui" data-solo="pano sfera">Usa questa direzione come centro</button>
+ <div class="tre"><button id="vaiA">Vai ad A</button><button id="centro">Centro</button><button id="vaiB">Vai a B</button></div>
+ <button id="prova">Scatto di prova</button>
+</section>
+<section role="tabpanel" id="p1" aria-labelledby="t1" hidden>
+ <div id="preset"></div>
+ <div class="due"><label>Focale (mm)<input id="foc" type="number" inputmode="decimal" min="8" max="800"></label><label>Sensore<select id="sen"><option value="22.3,14.9">APS-C Canon</option><option value="23.5,15.6">APS-C Nikon, Sony</option><option value="36,24">Pieno formato</option><option value="17.3,13">Micro 4/3</option></select></label>
+ <label>Tipo di obiettivo<select id="tip"><option value="n">Normale</option><option value="f">Fisheye</option></select></label>
+ <label>Macchina<select id="ori"><option value="v">Verticale</option><option value="o">Orizzontale</option></select></label><label data-solo="area">Distanza (m)<input id="dis" type="number" inputmode="decimal" min="0.5" max="500" step="0.1"></label></div>
+ <label><span>Sovrapposizione <b id="oov"></b></span><input type="range" id="ov" min="20" max="60" step="5"></label>
+ <div class="due" data-solo="area"><label>Larghezza da coprire (m)<input id="lar" type="number" inputmode="decimal" min="0.1" step="0.1"></label><label>Altezza da coprire (m)<input id="alt" type="number" inputmode="decimal" min="0.1" step="0.1"></label></div>
+ <button id="misure" data-solo="area">Calcola l'area da queste misure</button>
+ <p class="dati" id="calc"></p>
+ <button id="salva">Salva come preset</button>
+</section>
+<section role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+ <label><span>Attesa dopo il movimento <b id="oatt"></b></span><input type="range" id="att" min="0" max="5" step="0.5"></label>
+ <label><span><span id="efla"></span> <b id="ofla"></b></span><input type="range" id="fla" min="0" max="10" step="0.5"></label>
+ <label><span>Velocità tra gli scatti <b id="ovs"></b></span><input type="range" id="vs" min="1" max="8" step="1"></label>
+ <div class="due"><label>Tempo di posa (s)<input id="posa" type="number" inputmode="decimal" min="0" max="60" step="0.5"></label><label>Scatti per posizione<select id="np"><option value="1">1</option><option value="3">3, per HDR</option><option value="5">5, per HDR</option></select></label></div>
+ <label data-solo="area">Prima fila (il viso)<select id="rip"><option value="1">Una volta</option><option value="2">Ripeti 2 volte</option><option value="3">Ripeti 3 volte</option></select></label>
+ <label>Percorso<select id="per"><option value="s">A serpentina, più veloce</option><option value="r">Sempre da sinistra a destra</option></select></label>
+ <p class="dati" id="tcalc"></p>
+</section>
+<section role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+ <p class="dati" id="sal"></p>
+ <h2>Direzioni</h2>
+ <p>Mettiti dietro la macchina e prova le frecce: la testa deve puntare dove dice la freccia.</p>
+ <button id="sa" class="tg">Scambia orizzontale e verticale</button>
+ <div class="due"><button id="ix" class="tg">Inverti destra e sinistra</button><button id="iy" class="tg">Inverti su e giù</button></div>
+ <div class="fr" id="fr2"></div>
+ <h2>Punto zero</h2>
+ <p>Con la macchina in bolla, puntata al centro della scena.</p>
+ <button id="zero">Segna qui lo zero</button>
+ <h2>Taratura orizzontale</h2>
+ <p>Metti un segno tra base e testa, premi Inizio, falle fare un giro completo e quando i segni combaciano premi Fine.</p>
+ <div class="tre"><button id="gsx">↺ Gira</button><button id="gst">Ferma</button><button id="gdx">Gira ↻</button></div>
+ <div class="due"><button id="gx0">Inizio giro</button><button id="gx1">Fine giro</button></div>
+ <h2>Taratura verticale</h2>
+ <p>Con la livella del telefono sulla macchina: premi Inizio, inclina con il joystick di almeno 20°, scrivi di quanti gradi e premi Fine.</p>
+ <div class="tre"><button id="gy0">Inizio</button><label>Gradi<input id="gyg" type="number" inputmode="decimal" value="20" min="5" max="60" step="0.5"></label><button id="gy1">Fine</button></div>
+ <h2>Aggiorna il programma</h2>
+ <input id="file" type="file" accept=".bin" aria-label="File di aggiornamento"><button id="carica">Carica aggiornamento</button>
+</section>
+</div></main>
+<footer><div id="barra"></div><div id="conto"><strong id="n"></strong><span id="tempo"></span></div><button id="stop" hidden>Ferma</button><button id="vai">Avvia</button></footer>
+<script>
+{
+const $=i=>document.getElementById(i),R=Math.PI/180,D=180/Math.PI,LIM=25,it=(v,d=1)=>v.toLocaleString('it-IT',{minimumFractionDigits:d,maximumFractionDigits:d});
+const BASE={foc:100,sen:'22.3,14.9',ori:'v',dis:2,ov:40,lar:1.2,alt:2.1,att:.5,fla:2.5,vel:5,vs:6,rip:'1',per:'s',mod:'area',tip:'n',posa:0,np:'1',amp:180,fil:'1',cen:0,hor:0,mem:{},A:[-12.5,21.4],B:[12.5,-21.4]};
+const DEF={area:{foc:100,tip:'n',ori:'v',ov:40,att:.5,fla:2.5,posa:0,np:'1'},pano:{foc:50,tip:'n',ori:'v',ov:30,att:1,fla:1,posa:0,np:'1'},sfera:{foc:10,tip:'n',ori:'v',ov:30,att:1.5,fla:1,posa:0,np:'1'}};
+const PRE={area:[['Ritratto 100 mm',{foc:100,dis:2,lar:1.2,alt:2.1,ori:'v',ov:40}],['Ritratto 50 mm',{foc:50,dis:2,lar:1.2,alt:2.1,ori:'v',ov:40}],['Oggetto 100 mm',{foc:100,dis:1.5,lar:.6,alt:.6,ori:'v',ov:40}]],
+ pano:[['Paesaggio 180°',{foc:50,tip:'n',amp:180,fil:'1',ov:30}],['Giro completo',{foc:35,tip:'n',amp:360,fil:'1',ov:30}],['Gigapixel 200 mm',{foc:200,tip:'n',amp:90,fil:'4',ov:30}]],
+ sfera:[['Grandangolo 10 mm',{foc:10,tip:'n',ov:30}],['Fisheye 8 mm',{foc:8,tip:'f',ov:30}],['Zoom base 18 mm',{foc:18,tip:'n',ov:30}]]};
+const MAX=1500;
+let s={...BASE},miei=[],stato='fermo',coda=[],k=0,fatti={},segni=new Set(),st={ok:0,v:1.1,x:0,y:0,tx:728.18,ty:728.18},giraAuto=0,ultimoMsg='';
+try{const m=JSON.parse(localStorage.testaZifon||'null');if(m){s={...BASE,...m.s};miei=m.miei||[]}}catch(e){}
+const salva=()=>{try{localStorage.testaZifon=JSON.stringify({s,miei})}catch(e){}};
+const gs=l=>Math.max(.05,st.v*l/8); // gradi al secondo, dalla velocita' misurata dalla testa
+// ---- La testa vera: ogni comando e' una richiesta all'ESP32 ----
+const chiedi=async(u,o={})=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),o.t||2500);try{const q=await fetch(u,{cache:'no-store',signal:c.signal,...o});if(!q.ok)throw new Error(await q.text());return await q.text()}finally{clearTimeout(t)}};
+const manda=(u,o)=>chiedi(u,o).catch(()=>avviso('Comando non arrivato: controlla il Wi-Fi della testa.'));
+const testa={az:0,el:0,
+ vai(a,e,g){manda(`/vai?a=${a.toFixed(3)}&e=${Math.max(-LIM,Math.min(LIM,e)).toFixed(3)}&v=${g||8}`)},ferma(){manda('/ferma')},
+ scatta(){lampo();manda('/scatta')}};
+function lampo(){$('quadro').classList.add('lampo');setTimeout(()=>$('quadro').classList.remove('lampo'),120)}
+// ---- Calcoli ----
+function campo(){const[l,c]=s.sen.split(',').map(Number),w=s.ori==='v'?c:l,h=s.ori==='v'?l:c,f=x=>s.tip==='f'?Math.min(180,4*Math.asin(Math.min(.7071,x/4/s.foc))*D):2*Math.atan(x/2/s.foc)*D;return[f(w),f(h)]}
+function griglia(){const[fw,fh]=campo(),q=1-s.ov/100,file=[];let lim=0;
+ const riga=(e,da,n,p,w,h)=>file.push([...Array(n).keys()].map(c=>({a:da+c*p,e,w,h})));
+ if(s.mod==='area'){const dx=s.B[0]-s.A[0],dy=s.A[1]-s.B[1],C=Math.ceil(dx/(fw*q)-.02)+1,n=Math.ceil(dy/(fh*q)-.02)+1,px=C>1?dx/(C-1):fw*q,py=n>1?dy/(n-1):fh*q;for(let i=0;i<n&&C*n<=MAX;i++)riga(s.A[1]-i*py,s.A[0],C,px,px,py);return fine({fw,fh,px,py,file,n:C*n})}
+ if(s.mod==='pano'){const giro=s.amp>=360,p0=fw*q,C=giro?Math.ceil(360/p0):Math.max(1,Math.ceil((s.amp-fw)/p0-.02)+1),px=giro?360/C:C>1?(s.amp-fw)/(C-1):p0;let n=+s.fil,py=fh*q;const m=(n-1)*py/2;if(m>LIM){lim=1;n=Math.floor(2*LIM/py)+1}
+  const h=Math.max(-LIM+(n-1)*py/2,Math.min(LIM-(n-1)*py/2,s.hor)),x0=s.cen-(giro?180-px/2:(C-1)*px/2);for(let i=0;i<n&&C*n<=MAX;i++)riga(h+((n-1)/2-i)*py,x0,C,px,px,py);return fine({fw,fh,px,py,file,n:C*n,lim,giro})}
+ const n=fh>=180?1:Math.ceil(2*LIM/(fh*q))+1,py=n>1?2*LIM/(n-1):fh;let tot=0;for(let i=0;i<n;i++){const e=n>1?LIM-i*py:0,ei=Math.max(0,Math.abs(e)-py/2)*R,C=Math.max(3,Math.ceil(360/Math.min(180,fw*q/Math.cos(ei))));tot+=C;if(tot<=MAX)riga(e,s.cen-180+180/C,C,360/C,360/C,py)}
+ return fine({fw,fh,px:file[0][0].w,py,file,n:tot,giro:1,buco:Math.max(0,90-(n>1?LIM:0)-fh/2)})}
+function fine(g){g.celle=g.file.flat();return g}
+const cella=(g,i)=>[g.celle[i].a,g.celle[i].e];
+function percorso(g){const o=[];let b=0,v=0;g.file.forEach((f,r)=>{for(let t=0;t<(r||s.mod!=='area'?1:+s.rip);t++,v++){const l=f.map((_,c)=>b+c);o.push(...(s.per==='s'&&v%2?l.reverse():l))}b+=f.length});return o}
+function durata(l,g){let t=0,p=null;const u=Math.max(s.posa,s.fla);for(const i of l){const q=cella(g,i);t+=(p?Math.max(Math.max(Math.abs(q[0]-p[0]),Math.abs(q[1]-p[1]))/gs(s.vs)+s.att+s.posa,s.fla):s.att+s.posa)+(s.np-1)*u;p=q}return t}
+const mmss=t=>{t=Math.round(t);const h=Math.floor(t/3600),m=Math.floor(t%3600/60);return h?`${h} h ${m} min`:m?`${m} min ${String(t%60).padStart(2,'0')} s`:`${t} s`};
+let G,P;
+function aggiorna(nuovo=true){G=griglia();P=percorso(G);if(nuovo&&stato!=='corsa'&&stato!=='pausa'){fatti={};segni.clear();stato='fermo';coda=[];k=0}
+ for(const i of['foc','sen','ori','dis','ov','lar','alt','att','fla','vel','vs','rip','per','tip','posa','np','amp','fil'])if(document.activeElement!==$(i))$(i).value=s[i];
+ $('ovel').textContent=s.vel+' di 8';$('oov').textContent=s.ov+'%';$('oatt').textContent=it(s.att)+' s';$('ofla').textContent=it(s.fla)+' s';$('ovs').textContent=s.vs+' di 8';
+const gr=v=>Math.round(v)+'°',N=G.celle.length,fr=G.file.map(f=>f.length);
+ for(const e of document.querySelectorAll('[data-solo]'))e.hidden=!e.dataset.solo.split(' ').includes(s.mod);
+ for(const b of $('modi').children)b.setAttribute('aria-pressed',b.dataset.m===s.mod);
+ $('vaiA').textContent=s.mod==='area'?'Vai ad A':'Inizio';$('vaiB').textContent=s.mod==='area'?'Vai a B':'Fine';$('efla').textContent=s.mod==='area'?'Ricarica del flash':'Pausa minima tra gli scatti';
+ $('calc').textContent=`Ogni foto copre ${it(G.fw)}° × ${it(G.fh)}°. `+(s.mod==='sfera'?`File: ${fr.join(' + ')} posizioni.`:`Griglia: ${fr[0]} colonne × ${fr.length} file, passo ${it(G.px)}°`+(fr.length>1?` × ${it(G.py)}°.`:'.'))+(G.lim?' Le altre file non ci stanno: la testa si inclina di 50° in tutto.':'');
+ if(s.mod==='sfera'){const b=G.buco,lato=Math.min(G.fw,G.fh)/2;$('sf').textContent=b<1?'La testa copre tutta la sfera. In basso resterà il treppiede: aggiungi una foto a mano del suolo.':`La testa copre da −${gr(90-b)} a +${gr(90-b)}. Restano scoperti ${gr(b)} attorno allo zenit e al suolo: `+(lato>b*1.15?'basta una foto a mano verso l\'alto e una verso il basso.':'troppo per una foto sola. Usa un obiettivo più corto o una staffa che inclini la macchina.')}
+ $('tcalc').textContent=`${P.length*s.np} scatti in ${N} posizioni, circa ${mmss(durata(P,G))}. `+(st.tar?'':'La testa non è ancora tarata: vedi la scheda Testa.');
+ disegna();barra();salva()}
+function disegna(){let x0,x1,y0,y1,f='';
+ if(s.mod==='sfera'){x0=s.cen-180;x1=s.cen+180;y0=-90;y1=90}else{const c=G.celle,mx=(s.mod==='pano'&&G.giro?0:G.fw/2)+(s.mod==='area'?1.5:3),my=G.fh/2+(s.mod==='area'?1.5:3);x0=Math.min(...c.map(q=>q.a-(G.giro?q.w/2:0)))-mx;x1=Math.max(...c.map(q=>q.a+(G.giro?q.w/2:0)))+mx;y0=-Math.max(...c.map(q=>q.e))-my;y1=-Math.min(...c.map(q=>q.e))+my}
+ $('svg').setAttribute('viewBox',[x0,y0,x1-x0,y1-y0].join(' '));
+ if(s.mod==='area'){const a=m=>Math.atan(m/s.dis)*D,cx=(s.A[0]+s.B[0])/2,cy=(s.A[1]+s.B[1])/2,pt=(x,y)=>it2(a(x)+cx)+','+it2(-a(y)-cy),H=[[0,.875],[.07,.85],[.085,.76],[.06,.66],[.045,.62],[.06,.59],[.19,.54],[.23,.45],[.27,.2],[.26,-.02],[.21,-.03],[.2,.18],[.165,.32],[.15,.12],[.18,-.05],[.17,-.4],[.13,-.8],[.17,-.86],[.05,-.875],[.05,-.45],[.01,-.12]];
+  f=`<path class="uomo" d="M${H.map(q=>pt(...q)).join('L')}L${H.slice().reverse().map(q=>pt(-q[0],q[1])).join('L')}Z"/>`}
+ else{let d=`M${it2(x0)},${it2(y1)}`;for(let i=0;i<=180;i++){const x=x0+(x1-x0)*i/180,u=x*R;d+=`L${it2(x)},${it2(-(5+4*Math.sin(3*u+1)+2.6*Math.abs(Math.sin(8*u+2))+1.5*Math.abs(Math.sin(19*u))))}`}
+  f=`<path class="uomo" d="${d}L${it2(x1)},${it2(y1)}Z"/><path class="oriz" d="M${x0},0H${x1}"/>`;if(G.buco>=1)f+=`<rect class="vuoto" x="${x0}" y="-90" width="360" height="${G.buco}"/><rect class="vuoto" x="${x0}" y="${90-G.buco}" width="360" height="${G.buco}"/>`}
+ $('fig').innerHTML=f;
+ $('celle').innerHTML=G.celle.map((q,i)=>{const w=q.w*.94,h=q.h*.94;return`<rect class="c" data-i="${i}" x="${q.a-w/2}" y="${-q.e-h/2}" width="${w}" height="${h}" rx="${Math.min(w,h)*.05}"/>`}).join('');tinte()}
+const it2=v=>v.toFixed(2);
+function tinte(){for(const r of $('celle').children){const i=+r.dataset.i;r.setAttribute('class','c'+(segni.has(i)?' no':fatti[i]?' ok':''))}}
+function barra(){const run=stato==='corsa'||stato==='pausa',v=$('vai'),n=segni.size;
+ $('stop').hidden=!run;v.textContent=stato==='corsa'?'Pausa':stato==='pausa'?'Riprendi':n?`Rifai ${n}`:stato==='fine'?'Nuova sequenza':'Avvia';
+ if(run){$('n').textContent=`${k*s.np} di ${coda.length*s.np}`;$('tempo').textContent=(stato==='pausa'?'In pausa, ':'')+'mancano '+mmss(durata(coda.slice(k),G));$('barra').style.width=100*k/coda.length+'%'}
+ else{$('n').textContent=n?`${n} da rifare`:stato==='fine'?'Completato':`${P.length*s.np} scatti`;$('tempo').textContent=n?'circa '+mmss(durata([...segni],G)):stato==='fine'?`${G.celle.length} posizioni coperte`:`${s.mod==='sfera'?G.file.map(f=>f.length).join(' + '):G.file[0].length+' × '+G.file.length}, circa ${mmss(durata(P,G))}`;$('barra').style.width=stato==='fine'?'100%':0}
+ $('nota').textContent=stato==='fine'?'Tocca uno scatto venuto male per rifarlo.':run?'':s.mod==='area'?'A e B sono i due angoli dell\'area da coprire.':s.mod==='pano'?'Punta la testa al centro della scena, poi segnalo.':G.buco>=1?'In arancione le zone che la testa non raggiunge.':'La testa copre tutta la sfera.';
+ for(const e of document.querySelectorAll('#modi button,#pannello section button,#pannello input,#pannello select'))e.disabled=run}
+function avviso(t){$('nota').textContent=t}
+// ---- Sequenza: la esegue l'ESP32, la pagina la prepara e la segue ----
+async function avvia(l){if(!st.ok){avviso('La testa non è collegata.');return}
+ const {mem,...note}=s,corpo=JSON.stringify({s:note,coda:l})+'\n'+[s.att,s.fla,s.posa,s.np,s.vs].join(',')+'\n'+l.map(i=>cella(G,i).map(v=>v.toFixed(3)).join(',')).join('\n');
+ try{await chiedi('/avvia',{method:'POST',headers:{'Content-Type':'text/plain'},body:corpo,t:8000});turno++;coda=l;k=0;stato='corsa';barra()}catch(e){avviso('Avvio non riuscito. Riprova.')}}
+$('vai').onclick=()=>{if(stato==='corsa')manda('/pausa');else if(stato==='pausa')manda('/riprendi');
+ else if(segni.size)avvia([...segni].sort((a,b)=>a-b));else{fatti={};tinte();avvia(P.slice())}};
+$('stop').onclick=()=>manda('/annulla');
+const STATI=['fermo','fermo','fermo','corsa','pausa','fine'];
+let js=[0,0],scPrima=0,vPrima=0,turno=0;
+function ricevi(d){const prima=stato,kp=k,tar=st.tar;st=d;testa.az=d.az;testa.el=d.el;const nuovo=STATI[d.st];
+ if(coda.length&&d.n===coda.length&&d.st>=3){k=d.k;for(let i=kp;i<k;i++){fatti[coda[i]]=1;segni.delete(coda[i])}stato=nuovo}else if(d.st<3&&(stato==='corsa'||stato==='pausa'))stato='fermo';
+ if(d.sc!==scPrima){scPrima=d.sc;if(d.sc&&stato==='corsa')lampo()}
+ if(stato!==prima||k!==kp){tinte();barra()}
+ if(tar!==d.tar||Math.abs(d.v-vPrima)>.15*vPrima){vPrima=d.v;if(libero())aggiorna(false)}
+ if(d.msg!==ultimoMsg){ultimoMsg=d.msg;if(d.msg)avviso(d.msg)}
+ for(const i of['ix','iy','sa'])$(i).setAttribute('aria-pressed',!!d[i]);
+ const b=$('sim');b.textContent=d.ok?'Testa collegata':d.radio?'Cerco la testa…':'Radio assente';b.className=d.ok?'si':'no';
+ $('sal').textContent=d.ok?`Canale ${d.ch}. Velocità massima misurata: ${it(d.v)}° al secondo. `+(d.tar?`Taratura: ${it(d.tx)} e ${it(d.ty)} passi per grado.`:'Taratura da fare: finché manca, i gradi possono essere sbagliati.'):d.radio?'La testa non risponde. Accendila e spegni il telecomando originale.':'Un modulo radio non risponde: controlla i cavetti.'}
+async function segui(){const q=turno;try{const d=JSON.parse(await chiedi('/stato'));if(q===turno)ricevi(d)}catch(e){$('sim').textContent='Wi-Fi assente';$('sim').className='no'}setTimeout(segui,document.hidden?1500:220)}
+async function guidaMano(){const v=giraAuto?[giraAuto*8,0]:[js[0]*s.vel,js[1]*s.vel];if((v[0]||v[1])&&libero()){const f=x=>Math.sign(x)*Math.ceil(Math.abs(x)-.3);try{await chiedi(`/joy?x=${f(v[0])}&y=${f(v[1])}`,{t:500})}catch(e){}}setTimeout(guidaMano,120)}
+function giro(){const vis=G.giro?((testa.az-s.cen+180)%360+360)%360-180+s.cen:testa.az;[...$('quadro').children].forEach((q,j)=>{q.setAttribute('x',vis-G.fw/2+(j?(vis>s.cen?-360:360):0));q.setAttribute('y',-testa.el-G.fh/2);q.setAttribute('width',G.fw);q.setAttribute('height',G.fh);q.style.display=j&&!G.giro?'none':''});
+ $('pos').textContent=`Orizzontale ${it(testa.az)}°, verticale ${it(testa.el)}°`;requestAnimationFrame(giro)}
+// ---- Comandi ----
+const joy=$('joy'),muoviLeva=()=>$('leva').style.transform=`translate(${js[0]*44}px,${-js[1]*44}px)`;
+const libero=()=>stato!=='corsa'&&stato!=='pausa';
+const punta=e=>{const b=joy.getBoundingClientRect();let x=(e.clientX-b.left-b.width/2)/55,y=-(e.clientY-b.top-b.height/2)/55;const m=Math.hypot(x,y);if(m>1){x/=m;y/=m}js=m<.12?[0,0]:[x,y];muoviLeva()};
+joy.onpointerdown=e=>{if(!libero())return;joy.setPointerCapture(e.pointerId);punta(e)};joy.onpointermove=e=>{if(joy.hasPointerCapture(e.pointerId))punta(e)};
+const lascia=()=>{js=[0,0];muoviLeva();testa.ferma()};joy.onpointerup=joy.onpointercancel=()=>{if(libero())lascia()};joy.onblur=()=>{if(libero())lascia()};
+const fr={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,1],ArrowDown:[0,-1]};joy.onkeydown=e=>{if(fr[e.key]&&libero()){e.preventDefault();js=fr[e.key];muoviLeva()}};joy.onkeyup=()=>{if(libero())lascia()};
+$('fr2').innerHTML=document.querySelector('.fr').innerHTML;for(const b of document.querySelectorAll('[data-p]'))b.onclick=()=>{const[x,y]=b.dataset.p.split(',').map(Number);testa.vai(testa.az+x*.5,testa.el+y*.5,5)};
+const segna=n=>{const p=[testa.az,testa.el],a=n==='A'?p:s.A,b=n==='A'?s.B:p;if(b[0]<a[0]||b[1]>a[1]){avviso('Il punto in alto a sinistra deve stare sopra e a sinistra dell\'altro.');return}
+ const v=s[n];s[n]=p;const g=griglia();if(g.n>MAX){s[n]=v;avviso('Area troppo grande: più di 1500 scatti.');return}aggiorna();avviso(n==='A'?'Angolo A in alto a sinistra segnato.':'Angolo B in basso a destra segnato.')};
+$('segA').onclick=()=>segna('A');$('segB').onclick=()=>segna('B');const estr=n=>{const c=G.celle,q=s.mod==='area'?null:n==='A'?c[0]:c[c.length-1];testa.vai(...(q?[q.a,q.e]:s[n]),8)};$('vaiA').onclick=()=>estr('A');$('vaiB').onclick=()=>estr('B');$('centro').onclick=()=>s.mod==='area'?testa.vai((s.A[0]+s.B[0])/2,(s.A[1]+s.B[1])/2,8):testa.vai(s.cen,s.mod==='pano'?s.hor:0,8);$('qui').onclick=()=>{s.cen=testa.az;s.hor=testa.el;aggiorna();avviso('Centro della scena segnato.')};$('prova').onclick=()=>testa.scatta();
+function daMisure(){const g=griglia(),x=Math.max(0,Math.atan(s.lar/2/s.dis)*D-g.fw/2),yy=Math.max(0,Math.atan(s.alt/2/s.dis)*D-g.fh/2),y=Math.min(LIM,yy),A=s.A,B=s.B,ca=testa.az,ce=Math.max(-LIM+y,Math.min(LIM-y,testa.el));s.A=[ca-x,ce+y];s.B=[ca+x,ce-y];const n=griglia();
+ if(n.n>MAX){s.A=A;s.B=B;avviso('Area troppo grande: più di 1500 scatti.');return}aggiorna();avviso(yy>LIM?'La testa si inclina di 50° in tutto: l\'altezza richiesta non ci sta. Allontanati.':'Area calcolata attorno a dove punta la testa.')}
+$('misure').onclick=daMisure;
+const num={foc:[8,800],dis:[.5,500],lar:[.1,500],alt:[.1,500],posa:[0,60],amp:[20,360]};
+for(const i of['foc','dis','lar','alt','ov','att','fla','vel','vs','posa','amp'])$(i).oninput=()=>{const v=parseFloat($(i).value);if(!isFinite(v)||num[i]&&(v<num[i][0]||v>num[i][1]))return;const o=s[i];s[i]=v;const g=griglia();if(g.n>MAX){s[i]=o;avviso('Troppi scatti: più di 1500. Riduci prima l\'area.');return}aggiorna(!['att','fla','vel','vs','lar','alt','posa'].includes(i))};
+for(const i of['foc','dis','lar','alt','posa','amp'])$(i).onblur=()=>{$(i).value=s[i]};
+for(const i of['sen','ori','rip','per','tip','np','fil'])$(i).onchange=()=>{const o=s[i];s[i]=$(i).value;if(griglia().n>MAX){s[i]=o;$(i).value=o;avviso('Troppi scatti: più di 1500.');return}aggiorna()};
+$('modi').onclick=e=>{const m=e.target.dataset.m;giraAuto=0;if(!m||m===s.mod||!libero())return;const v={};for(const c in DEF[m])v[c]=s[c];s.mem={...s.mem,[s.mod]:v};Object.assign(s,DEF[m],s.mem[m]);s.mod=m;testa.ferma();presets();aggiorna()};
+function presets(){const l=[...PRE[s.mod],...miei.filter(m=>(m[1].mod||'area')===s.mod)];$('preset').replaceChildren(...l.map(p=>{const b=document.createElement('button');b.textContent=p[0];b.onclick=()=>{Object.assign(s,p[1]);s.mod==='area'&&!p[1].A?daMisure():aggiorna()};return b}))}
+$('salva').onclick=()=>{const{mem,vel,...v}=s,n=`${s.foc} mm, `+(s.mod==='pano'?s.amp+'°, '+G.file.length+(G.file.length>1?' file':' fila'):G.celle.length+' posizioni');miei=miei.filter(m=>m[0]!==n||m[1].mod!==s.mod);miei.push([n,v]);salva();presets();avviso('Preset salvato: '+n)};
+$('celle').onclick=e=>{const r=e.target.closest('.c');if(!r||!libero())return;const i=+r.dataset.i;if(fatti[i]){segni.has(i)?segni.delete(i):segni.add(i);tinte();barra()}else{const[a,b]=cella(G,i);testa.vai(a,b,8)}};
+$('sim').onclick=()=>apri(3);
+// ---- Taratura e aggiornamento ----
+let gx=null,gy=null;const ferma=()=>{giraAuto=0;testa.ferma()};
+$('zero').onclick=async()=>{await manda('/zero');s.cen=0;s.hor=0;if(s.mod==='area'){testa.az=testa.el=0;daMisure()}else aggiorna();avviso('Zero segnato.')};
+for(const i of['ix','iy','sa'])$(i).onclick=async()=>{if(!st.ok&&!st.radio)return;const v={ix:st.ix?1:0,iy:st.iy?1:0,sa:st.sa?1:0};v[i]=1-v[i];await manda(`/assi?ix=${v.ix}&iy=${v.iy}&sa=${v.sa}`);avviso('Direzione cambiata: riprova le frecce.')};
+$('gsx').onclick=()=>{giraAuto=-1};$('gdx').onclick=()=>{giraAuto=1};$('gst').onclick=ferma;
+$('gx0').onclick=()=>{gx=st.x;avviso('Inizio segnato. Fai un giro completo, poi premi Fine giro.')};
+$('gx1').onclick=async()=>{ferma();if(gx===null){avviso('Premi prima Inizio giro.');return}await new Promise(q=>setTimeout(q,900));const d=Math.abs(st.x-gx);if(d<2000){avviso('Movimento troppo piccolo: serve un giro completo.');return}await manda('/tara?x='+(d/360).toFixed(4));gx=null;avviso(`Taratura orizzontale salvata: ${it(d/360)} passi per grado.`)};
+$('gy0').onclick=()=>{gy=st.y;avviso('Inizio segnato. Inclina la testa, poi scrivi i gradi e premi Fine.')};
+$('gy1').onclick=async()=>{const g=parseFloat($('gyg').value),d=Math.abs(st.y-gy);if(gy===null){avviso('Premi prima Inizio.');return}if(!(g>=5&&g<=60)||d<200){avviso('Servono almeno 5° e un movimento reale.');return}await manda('/tara?y='+(d/g).toFixed(4));gy=null;avviso(`Taratura verticale salvata: ${it(d/g)} passi per grado.`)};
+$('carica').onclick=async()=>{const f=$('file').files[0];if(!f){avviso('Scegli prima il file di aggiornamento.');return}if(/completo/i.test(f.name)){avviso('Questo è il file per il cavo USB. Qui serve aggiornamento-zifon.bin.');return}const d=new FormData();d.append('f',f);avviso('Carico l\'aggiornamento, non spegnere…');try{await chiedi('/aggiorna',{method:'POST',body:d,t:90000});avviso('Aggiornato. La scheda si riavvia: ricollegati al Wi-Fi.')}catch(e){avviso('Aggiornamento non riuscito.')}};
+const tab=[0,1,2,3].map(i=>$('t'+i)),apri=n=>tab.forEach((t,i)=>{t.setAttribute('aria-selected',i===n);t.tabIndex=i===n?0:-1;$('p'+i).hidden=i!==n});
+tab.forEach((t,i)=>{t.onclick=()=>apri(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+4)%4;apri(n);tab[n].focus()}}});
+async function via(){let c=[];try{const p=JSON.parse(await chiedi('/piano')||'null'),d=JSON.parse(await chiedi('/stato'));if(p&&d.st>=3){Object.assign(s,p.s);c=p.coda}st=d}catch(e){}
+ apri(0);presets();aggiorna();coda=c;segui();guidaMano();requestAnimationFrame(giro)}
+via();
+}
+</script></body></html>

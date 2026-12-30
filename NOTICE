@@ -1,0 +1,13 @@
+zifon-pt2000-esp32
+Copyright 2026 Thierry Vuillermoz
+
+Il protocollo radio si basa sul lavoro di Joe Desbonnet:
+  zifon_pt5000, https://github.com/jdesbonnet/zifon_pt5000
+  distribuito con licenza Apache-2.0
+
+La pagina contiene un sottoinsieme modificato e rinominato di PT Sans Narrow Bold,
+  Copyright (c) 2009 ParaType Ltd., con licenza SIL Open Font License 1.1
+  (testo in licenze/OFL-PT-Sans-Narrow.txt)
+
+Il nome Vuillermozfoto e il logo VT non sono coperti dalla licenza Apache-2.0:
+  se pubblichi una tua versione, sostituiscili.
